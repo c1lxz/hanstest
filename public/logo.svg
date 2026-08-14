@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="Website logo icon with thin contoured underline">
+  <defs>
+    <linearGradient id="brandOrange" x1="160" y1="88" x2="864" y2="936" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff6a00"/>
+      <stop offset="1" stop-color="#ef5501"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="220" fill="url(#brandOrange)"/>
+  <path d="M 850 188 L 837 182 L 807 181 L 787 184 L 764 190 L 742 199 L 735 205 L 730 216 L 710 283 L 681 391 L 682 392 L 671 433 L 659 488 L 659 495 L 654 512 L 644 572 L 642 574 L 580 577 L 558 580 L 556 578 L 561 552 L 595 418 L 647 242 L 647 232 L 641 225 L 620 222 L 575 228 L 546 237 L 538 241 L 532 247 L 470 463 L 467 480 L 455 522 L 441 591 L 437 594 L 394 601 L 350 611 L 348 609 L 348 605 L 381 487 L 434 319 L 461 242 L 463 229 L 455 219 L 434 207 L 416 201 L 401 200 L 357 224 L 295 252 L 239 273 L 199 285 L 176 289 L 173 293 L 173 297 L 179 307 L 186 313 L 200 318 L 209 318 L 243 312 L 289 300 L 325 289 L 327 291 L 262 491 L 260 502 L 237 576 L 222 631 L 221 641 L 217 646 L 178 661 L 171 667 L 171 678 L 173 685 L 186 709 L 204 725 L 215 729 L 222 729 L 264 715 L 280 707 L 295 705 L 320 696 L 357 688 L 371 683 L 458 666 L 510 658 L 568 651 L 665 643 L 675 644 L 726 642 L 761 643 L 790 647 L 805 646 L 807 643 L 806 627 L 793 600 L 780 584 L 776 581 L 762 577 L 760 572 L 842 253 L 853 197 Z" transform="matrix(1.115 0 0 1.115 -57 -2)" fill="#ffffff" fill-rule="evenodd"/>
+  <path d="M 208 861 C 285 836 363 811 459 794 C 552 777 650 764 786 767" fill="none" stroke="#111111" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
